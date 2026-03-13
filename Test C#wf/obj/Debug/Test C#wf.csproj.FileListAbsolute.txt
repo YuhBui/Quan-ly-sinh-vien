@@ -1,0 +1,11 @@
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\bin\Debug\Test C#wf.exe.config
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\bin\Debug\Test C#wf.exe
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\bin\Debug\Test C#wf.pdb
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test C#wf.csproj.AssemblyReference.cache
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test_C_wf.Properties.Resources.resources
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test C#wf.csproj.GenerateResource.cache
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test C#wf.csproj.CoreCompileInputs.cache
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test C#wf.exe
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test C#wf.pdb
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test_C_wf.Login.resources
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test_C_wf.FormMain.resources

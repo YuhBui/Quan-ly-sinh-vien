@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|d:\\coding shit\\code\\visualstudio\\test\\c#testing\\testcsharpwinform\\test c#wf\\test c#wf\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|solutionrelative:test c#wf\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\test c#wf\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|solutionrelative:test c#wf\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\test c#wf\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|solutionrelative:test c#wf\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\test c#wf\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|solutionrelative:test c#wf\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\test c#wf\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|solutionrelative:test c#wf\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\test c#wf\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|solutionrelative:test c#wf\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\test c#wf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36F99622-964B-47F9-9A60-2F883E28B6BD}|Test C#wf\\Test C#wf.csproj|solutionrelative:test c#wf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\FormMain.cs",
+              "RelativeDocumentMoniker": "Test C#wf\\FormMain.cs",
+              "ToolTip": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\FormMain.cs",
+              "RelativeToolTip": "Test C#wf\\FormMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:35:03.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Program.cs",
+              "RelativeDocumentMoniker": "Test C#wf\\Program.cs",
+              "ToolTip": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Program.cs",
+              "RelativeToolTip": "Test C#wf\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T11:28:22.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Login.cs",
+              "RelativeDocumentMoniker": "Test C#wf\\Login.cs",
+              "ToolTip": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Login.cs",
+              "RelativeToolTip": "Test C#wf\\Login.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T00:54:23.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Login.cs",
+              "RelativeDocumentMoniker": "Test C#wf\\Login.cs",
+              "ToolTip": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Login.cs [Design]",
+              "RelativeToolTip": "Test C#wf\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T23:52:19.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.Designer.cs",
+              "DocumentMoniker": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Login.Designer.cs",
+              "RelativeDocumentMoniker": "Test C#wf\\Login.Designer.cs",
+              "ToolTip": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\Login.Designer.cs",
+              "RelativeToolTip": "Test C#wf\\Login.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T01:08:14.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormMain.Designer.cs",
+              "DocumentMoniker": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\FormMain.Designer.cs",
+              "RelativeDocumentMoniker": "Test C#wf\\FormMain.Designer.cs",
+              "ToolTip": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\FormMain.Designer.cs",
+              "RelativeToolTip": "Test C#wf\\FormMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:00:13.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\FormMain.cs",
+              "RelativeDocumentMoniker": "Test C#wf\\FormMain.cs",
+              "ToolTip": "D:\\Coding Shit\\CODE\\VisualStudio\\Test\\C#Testing\\TestCSharpWinform\\Test C#wf\\Test C#wf\\FormMain.cs [Design]",
+              "RelativeToolTip": "Test C#wf\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T00:56:29.654Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
