@@ -37,21 +37,19 @@
             this.label4 = new System.Windows.Forms.Label();
             this.txtGender = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
-            this.txtDateOfBirth = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.txtClass = new System.Windows.Forms.TextBox();
-            this.panel2 = new System.Windows.Forms.Panel();
             this.btnDel = new System.Windows.Forms.Button();
-            this.label7 = new System.Windows.Forms.Label();
             this.btnEdit = new System.Windows.Forms.Button();
             this.btnAdd = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.btnRefresh = new System.Windows.Forms.Button();
             this.panel3 = new System.Windows.Forms.Panel();
             this.label8 = new System.Windows.Forms.Label();
             this.btnSearch = new System.Windows.Forms.Button();
             this.txtSearch = new System.Windows.Forms.TextBox();
             this.gdvSinhVien = new System.Windows.Forms.DataGridView();
-            this.panel2.SuspendLayout();
+            this.dtpDateOfBirth = new System.Windows.Forms.DateTimePicker();
             this.panel1.SuspendLayout();
             this.panel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.gdvSinhVien)).BeginInit();
@@ -59,8 +57,12 @@
             // 
             // btnLogout
             // 
-            this.btnLogout.BackColor = System.Drawing.SystemColors.ActiveBorder;
-            this.btnLogout.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogout.BackColor = System.Drawing.Color.Silver;
+            this.btnLogout.FlatAppearance.BorderSize = 0;
+            this.btnLogout.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Gray;
+            this.btnLogout.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLogout.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLogout.Location = new System.Drawing.Point(29, 577);
             this.btnLogout.Name = "btnLogout";
             this.btnLogout.Size = new System.Drawing.Size(254, 39);
@@ -143,14 +145,6 @@
             this.label5.TabIndex = 7;
             this.label5.Text = "Ngày sinh";
             // 
-            // txtDateOfBirth
-            // 
-            this.txtDateOfBirth.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDateOfBirth.Location = new System.Drawing.Point(28, 272);
-            this.txtDateOfBirth.Name = "txtDateOfBirth";
-            this.txtDateOfBirth.Size = new System.Drawing.Size(255, 22);
-            this.txtDateOfBirth.TabIndex = 8;
-            // 
             // label6
             // 
             this.label6.AutoSize = true;
@@ -169,71 +163,69 @@
             this.txtClass.Size = new System.Drawing.Size(255, 22);
             this.txtClass.TabIndex = 10;
             // 
-            // panel2
-            // 
-            this.panel2.BackColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.panel2.Controls.Add(this.btnDel);
-            this.panel2.Controls.Add(this.label7);
-            this.panel2.Controls.Add(this.btnEdit);
-            this.panel2.Controls.Add(this.btnAdd);
-            this.panel2.Location = new System.Drawing.Point(29, 368);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(252, 180);
-            this.panel2.TabIndex = 16;
-            // 
             // btnDel
             // 
             this.btnDel.BackColor = System.Drawing.Color.Red;
-            this.btnDel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDel.Location = new System.Drawing.Point(21, 129);
+            this.btnDel.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDel.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.btnDel.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Maroon;
+            this.btnDel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDel.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnDel.Location = new System.Drawing.Point(28, 473);
             this.btnDel.Name = "btnDel";
-            this.btnDel.Size = new System.Drawing.Size(207, 40);
+            this.btnDel.Size = new System.Drawing.Size(121, 40);
             this.btnDel.TabIndex = 14;
-            this.btnDel.Text = "Xóa sinh viên";
+            this.btnDel.Text = "Xóa";
             this.btnDel.UseVisualStyleBackColor = false;
             this.btnDel.Click += new System.EventHandler(this.btnDel_Click);
             // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(46, 14);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(165, 24);
-            this.label7.TabIndex = 15;
-            this.label7.Text = "Chọn chức năng";
-            // 
             // btnEdit
             // 
-            this.btnEdit.BackColor = System.Drawing.Color.Yellow;
+            this.btnEdit.BackColor = System.Drawing.Color.ForestGreen;
+            this.btnEdit.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEdit.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Green;
+            this.btnEdit.FlatAppearance.MouseOverBackColor = System.Drawing.Color.DarkGreen;
+            this.btnEdit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEdit.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEdit.Location = new System.Drawing.Point(21, 86);
+            this.btnEdit.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnEdit.Location = new System.Drawing.Point(163, 428);
             this.btnEdit.Name = "btnEdit";
-            this.btnEdit.Size = new System.Drawing.Size(207, 37);
+            this.btnEdit.Size = new System.Drawing.Size(120, 37);
             this.btnEdit.TabIndex = 12;
-            this.btnEdit.Text = "Chỉnh sửa sinh viên ";
+            this.btnEdit.Text = "Sửa";
             this.btnEdit.UseVisualStyleBackColor = false;
             this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
             // 
             // btnAdd
             // 
-            this.btnAdd.BackColor = System.Drawing.Color.DodgerBlue;
+            this.btnAdd.BackColor = System.Drawing.Color.Blue;
+            this.btnAdd.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.btnAdd.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAdd.FlatAppearance.BorderSize = 0;
+            this.btnAdd.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
+            this.btnAdd.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Navy;
+            this.btnAdd.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAdd.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAdd.Location = new System.Drawing.Point(21, 41);
+            this.btnAdd.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnAdd.Location = new System.Drawing.Point(29, 428);
             this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(207, 39);
+            this.btnAdd.Size = new System.Drawing.Size(120, 39);
             this.btnAdd.TabIndex = 11;
-            this.btnAdd.Text = "Thêm sinh viên";
+            this.btnAdd.Text = "Thêm";
             this.btnAdd.UseVisualStyleBackColor = false;
             this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
             // 
             // panel1
             // 
-            this.panel1.Controls.Add(this.panel2);
+            this.panel1.Controls.Add(this.dtpDateOfBirth);
+            this.panel1.Controls.Add(this.btnRefresh);
+            this.panel1.Controls.Add(this.btnDel);
             this.panel1.Controls.Add(this.btnLogout);
             this.panel1.Controls.Add(this.txtClass);
+            this.panel1.Controls.Add(this.btnEdit);
             this.panel1.Controls.Add(this.label6);
-            this.panel1.Controls.Add(this.txtDateOfBirth);
+            this.panel1.Controls.Add(this.btnAdd);
             this.panel1.Controls.Add(this.label5);
             this.panel1.Controls.Add(this.txtGender);
             this.panel1.Controls.Add(this.label4);
@@ -246,6 +238,24 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(307, 644);
             this.panel1.TabIndex = 16;
+            // 
+            // btnRefresh
+            // 
+            this.btnRefresh.BackColor = System.Drawing.Color.Yellow;
+            this.btnRefresh.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRefresh.FlatAppearance.BorderSize = 0;
+            this.btnRefresh.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
+            this.btnRefresh.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Olive;
+            this.btnRefresh.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRefresh.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRefresh.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.btnRefresh.Location = new System.Drawing.Point(163, 473);
+            this.btnRefresh.Name = "btnRefresh";
+            this.btnRefresh.Size = new System.Drawing.Size(120, 40);
+            this.btnRefresh.TabIndex = 15;
+            this.btnRefresh.Text = "Làm mới";
+            this.btnRefresh.UseVisualStyleBackColor = false;
+            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
             // 
             // panel3
             // 
@@ -269,12 +279,16 @@
             // 
             // btnSearch
             // 
-            this.btnSearch.BackColor = System.Drawing.Color.MediumBlue;
-            this.btnSearch.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSearch.BackColor = System.Drawing.Color.Blue;
+            this.btnSearch.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSearch.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
+            this.btnSearch.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Navy;
+            this.btnSearch.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSearch.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSearch.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnSearch.Location = new System.Drawing.Point(355, 45);
+            this.btnSearch.Location = new System.Drawing.Point(355, 48);
             this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(95, 31);
+            this.btnSearch.Size = new System.Drawing.Size(81, 27);
             this.btnSearch.TabIndex = 1;
             this.btnSearch.Text = "Tìm kiếm";
             this.btnSearch.UseVisualStyleBackColor = false;
@@ -291,11 +305,23 @@
             // gdvSinhVien
             // 
             this.gdvSinhVien.BackgroundColor = System.Drawing.SystemColors.ControlLight;
+            this.gdvSinhVien.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
             this.gdvSinhVien.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.gdvSinhVien.Cursor = System.Windows.Forms.Cursors.Hand;
             this.gdvSinhVien.Location = new System.Drawing.Point(351, 101);
             this.gdvSinhVien.Name = "gdvSinhVien";
-            this.gdvSinhVien.Size = new System.Drawing.Size(780, 447);
+            this.gdvSinhVien.Size = new System.Drawing.Size(780, 515);
             this.gdvSinhVien.TabIndex = 20;
+            // 
+            // dtpDateOfBirth
+            // 
+            this.dtpDateOfBirth.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtpDateOfBirth.CustomFormat = "dd/MM/yyyy";
+            this.dtpDateOfBirth.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
+            this.dtpDateOfBirth.Location = new System.Drawing.Point(28, 272);
+            this.dtpDateOfBirth.Name = "dtpDateOfBirth";
+            this.dtpDateOfBirth.Size = new System.Drawing.Size(255, 20);
+            this.dtpDateOfBirth.TabIndex = 3;
             // 
             // FormMain
             // 
@@ -308,8 +334,6 @@
             this.Controls.Add(this.panel1);
             this.Name = "FormMain";
             this.Text = "FormMain";
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.panel3.ResumeLayout(false);
@@ -329,12 +353,9 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.TextBox txtGender;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox txtDateOfBirth;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.TextBox txtClass;
-        private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.Button btnDel;
-        private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Button btnEdit;
         private System.Windows.Forms.Button btnAdd;
         private System.Windows.Forms.Panel panel1;
@@ -343,5 +364,7 @@
         private System.Windows.Forms.TextBox txtSearch;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.DataGridView gdvSinhVien;
+        private System.Windows.Forms.Button btnRefresh;
+        private System.Windows.Forms.DateTimePicker dtpDateOfBirth;
     }
 }

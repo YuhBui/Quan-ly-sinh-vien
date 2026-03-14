@@ -24,8 +24,6 @@ namespace Test_C_wf
 
             if (user == "admin" && pass == "123456")
             {
-                MessageBox.Show("Đăng nhập thành công!", "Thông báo");
-
                 FormMain frmMain = new FormMain();
                 frmMain.Show();
 
@@ -35,11 +33,6 @@ namespace Test_C_wf
             {
                 MessageBox.Show("Sai tài khoản hoặc mật khẩu!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-        }
-
-        private void label3_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }

@@ -2,7 +2,9 @@
 using System.Data;
 using System.Data.SqlClient;
 using System.Drawing;
+using System.Globalization;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace Test_C_wf
 {
@@ -37,6 +39,8 @@ namespace Test_C_wf
 
             gdvSinhVien.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
+            dtpDateOfBirth.MaxDate = DateTime.Now;
+
             if (gdvSinhVien.Columns.Count > 0)
             {
                 gdvSinhVien.Columns["MSSV"].HeaderText = "MSSV";
@@ -59,7 +63,15 @@ namespace Test_C_wf
                     SqlDataAdapter da = new SqlDataAdapter(query, conn);
                     DataTable dt = new DataTable();
                     da.Fill(dt);
-                    gdvSinhVien.DataSource = dt; 
+
+                    gdvSinhVien.DataSource = dt;
+
+                    if (gdvSinhVien.Columns.Contains("NgaySinh"))
+                    {
+                        gdvSinhVien.Columns["NgaySinh"].DefaultCellStyle.Format = "dd/MM/yyyy";
+
+                        gdvSinhVien.Columns["NgaySinh"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
+                    }
                 }
                 catch (Exception ex)
                 {
@@ -68,29 +80,20 @@ namespace Test_C_wf
             }
         }
 
-        private void ClearTextBoxes()
-        {
-            txtCode.Clear();
-            txtName.Clear();
-            txtGender.Clear();
-            txtDateOfBirth.Clear();
-            txtClass.Clear();
-            txtCode.Focus(); 
-        }
-
         private void ResetState()
         {
             txtCode.Clear();
             txtName.Clear();
             txtGender.Clear();
-            txtDateOfBirth.Clear();
             txtClass.Clear();
+
+            dtpDateOfBirth.Value = DateTime.Today;
 
             txtCode.ReadOnly = false;
 
-            btnAdd.Enabled = true;  
-            btnEdit.Enabled = false; 
-            btnDel.Enabled = false; 
+            btnAdd.Enabled = true;
+            btnEdit.Enabled = true;
+            btnDel.Enabled = true;
 
             txtCode.Focus();
         }
@@ -110,12 +113,16 @@ namespace Test_C_wf
                 txtCode.Text = row.Cells["MSSV"].Value.ToString();
                 txtName.Text = row.Cells["HoTen"].Value.ToString();
                 txtGender.Text = row.Cells["GioiTinh"].Value.ToString();
-                txtDateOfBirth.Text = row.Cells["NgaySinh"].Value.ToString();
-                txtClass.Text = row.Cells["Lop"].Value.ToString();
+                if (row.Cells["NgaySinh"].Value != null && row.Cells["NgaySinh"].Value != DBNull.Value)
+                {
+                    dtpDateOfBirth.Value = Convert.ToDateTime(row.Cells["NgaySinh"].Value);
+                }
+                else
+                {
+                    dtpDateOfBirth.Value = DateTime.Now;
+                }
 
-                btnAdd.Enabled = false;  
-                btnEdit.Enabled = true;  
-                btnDel.Enabled = true;   
+                txtClass.Text = row.Cells["Lop"].Value.ToString();
 
                 txtCode.ReadOnly = true;
             }
@@ -123,10 +130,15 @@ namespace Test_C_wf
 
         private void btnAdd_Click(object sender, EventArgs e)
         {
+            if (txtCode.ReadOnly == true)
+            {
+                ResetState();
+                return;
+            }
+
             if (string.IsNullOrWhiteSpace(txtCode.Text))
             {
-                ClearTextBoxes();
-                MessageBox.Show("Mời bạn nhập thông tin sinh viên mới!");
+                txtCode.Focus();
                 return;
             }
 
@@ -137,7 +149,7 @@ namespace Test_C_wf
                 cmd.Parameters.AddWithValue("@MSSV", txtCode.Text);
                 cmd.Parameters.AddWithValue("@HoTen", txtName.Text);
                 cmd.Parameters.AddWithValue("@GioiTinh", txtGender.Text);
-                cmd.Parameters.AddWithValue("@NgaySinh", txtDateOfBirth.Text);
+                cmd.Parameters.AddWithValue("@NgaySinh", dtpDateOfBirth.Value.ToString("dd/MM/yyyy"));
                 cmd.Parameters.AddWithValue("@Lop", txtClass.Text);
 
                 try
@@ -146,11 +158,11 @@ namespace Test_C_wf
                     cmd.ExecuteNonQuery();
                     MessageBox.Show("Thêm sinh viên thành công!");
                     LoadData();
-                    ResetState();
+                    ResetState(); 
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi khi thêm (Có thể MSSV đã tồn tại): " + ex.Message);
+                    MessageBox.Show("Lỗi khi thêm (Có thể MSSV đã tồn tại): " + ex.Message, "Lỗi Database", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -166,7 +178,7 @@ namespace Test_C_wf
                 cmd.Parameters.AddWithValue("@MSSV", txtCode.Text);
                 cmd.Parameters.AddWithValue("@HoTen", txtName.Text);
                 cmd.Parameters.AddWithValue("@GioiTinh", txtGender.Text);
-                cmd.Parameters.AddWithValue("@NgaySinh", txtDateOfBirth.Text);
+                cmd.Parameters.AddWithValue("@NgaySinh", dtpDateOfBirth.Value.ToString("dd/MM/yyyy"));
                 cmd.Parameters.AddWithValue("@Lop", txtClass.Text);
 
                 try
@@ -243,6 +255,15 @@ namespace Test_C_wf
             Login loginForm = new Login();
             loginForm.ShowDialog();
             this.Close();
+        }
+
+        private void btnRefresh_Click(object sender, EventArgs e)
+        {
+            txtSearch.Clear();
+
+            LoadData();
+
+            ResetState();
         }
     }
 }
