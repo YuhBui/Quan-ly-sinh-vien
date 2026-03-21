@@ -9,3 +9,5 @@ D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test
 D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test C#wf.pdb
 D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test_C_wf.Login.resources
 D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test_C_wf.FormMain.resources
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test_C_wf.ucLopHoc.resources
+D:\Coding Shit\CODE\VisualStudio\Test\C#Testing\TestCSharpWinform\Test C#wf\Test C#wf\obj\Debug\Test_C_wf.ucSinhVien.resources
